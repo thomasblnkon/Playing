@@ -1,7 +1,7 @@
 import re
 
 
-f = open("/Users/thofer/Documents/Projekte/IOC/policy_ioc.txt", "r")
+f = open("pp1fint1001_20240916_123921_juniper.conf", "r")
 lines = f.readlines()
 newlines = []
 for line in lines:

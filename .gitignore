@@ -1,0 +1,5 @@
+.venv/
+AI/Agent/.env
+AI/Agent/checkpoint.db
+AI/Agent/checkpoint.db-shm
+AI/Agent/checkpoint.db-wal
